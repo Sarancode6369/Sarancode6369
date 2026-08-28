@@ -1,9 +1,7 @@
 # 👋 Hey, I'm Saran V
 
-### 💻 Software Developer | Java | React.js | Backend Development
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Software+Developer;Java+%7C+React.js+Developer;Backend+Development+Enthusiast;Building+Real-World+Projects;Always+Learning+%26+Improving" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Software+Developer;Java+%7C+React.js+%7C+JavaScript;Backend+%26+REST+API+Enthusiast;Building+Real-World+Projects;Always+Learning+%26+Improving" />
 </p>
 
 <p align="center">
@@ -11,58 +9,61 @@
     <img src="https://img.shields.io/badge/GitHub-Sarancode6369-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/saran-v-65bb31300/">
-    <img src="https://img.shields.io/badge/LinkedIn-Saran%20V-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="https://github.com/Sarancode6369/my-portfolio">
     <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
----
-
-## 👨‍💻 About Me
-
-🎓 B.Tech Information Technology graduate
-
-💻 I enjoy building software and working with web technologies
-
-☕ Comfortable with Java and Object-Oriented Programming
-
-⚛️ Exploring React.js and modern frontend development
-
-🔗 Interested in REST APIs and backend development
-
-🚀 Building real-world projects to sharpen my skills
-
-📚 Always learning new technologies and ways to solve problems
-
----
-
-## 🌐 Connect With Me
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/saran-v-65bb31300/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Sarancode6369">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://github.com/Sarancode6369/my-portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-00C7B7?style=for-the-badge&logo=googlechrome" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Sarancode6369&label=PROFILE%20VIEWS&style=for-the-badge" />
 </p>
 
 ---
 
-## 🛠️ Tech Stack
+## 🧑‍💻 About Me
 
-### 💻 Programming Languages
+🎓 **B.Tech Information Technology Graduate**
+
+💻 I enjoy building software and working with modern web technologies.
+
+☕ Comfortable with **Java, OOP and backend development**
+
+⚛️ Exploring **React.js** and modern frontend development
+
+🔗 Interested in **REST APIs, Spring Boot and database-driven applications**
+
+🚀 Building practical projects to strengthen my development skills
+
+📚 Always learning, experimenting and improving.
+
+---
+
+## ⚡ Quick Overview
+
+```text
+🎓 Education       → B.Tech Information Technology
+💻 Role             → Aspiring Software Developer
+☕ Primary Language → Java
+⚛️ Frontend         → React.js, JavaScript, HTML, CSS
+🌱 Backend          → Spring Boot, REST APIs
+🗄️ Database         → MySQL
+🔧 Tools            → Git, GitHub, Maven, VS Code
+🚀 Focus            → Software Development
+```
+
+---
+
+# 🛠️ Tech Stack
+
+### 💻 Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,python" />
+  <img src="https://skillicons.dev/icons?i=java,javascript,python" />
 </p>
 
-### 🌐 Frontend Development
+### 🌐 Frontend
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,react" />
@@ -74,7 +75,7 @@
   <img src="https://skillicons.dev/icons?i=spring,mysql" />
 </p>
 
-### 🔧 Tools & Technologies
+### 🔧 Development Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,maven,vscode" />
@@ -82,45 +83,45 @@
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 🔹 AI-Powered OCR Solution
+### 🤖 AI-Powered OCR Solution
 
-An AI-powered OCR project that recognizes and processes historical handwritten documents in regional languages.
+An AI-powered OCR solution designed to recognize and process **historical handwritten documents in regional languages**.
 
-**Technologies:** `Python` • `OCR` • `Deep Learning` • `Image Processing`
+**Tech:** `Python` `OCR` `Deep Learning` `Image Processing`
 
 ---
 
 ### 🔥 Real-Time Forest Fire Identification
 
-A deep learning project that detects forest fires from visual data and provides real-time insights.
+A deep-learning-based system designed to identify forest fires from visual data and provide analytical insights.
 
-**Technologies:** `Python` • `Deep Learning` • `YOLO` • `Computer Vision`
+**Tech:** `Python` `YOLO` `Deep Learning` `Computer Vision`
 
 ---
 
 ### 🔐 Blockchain-Based Decentralized Cloud Storage
 
-A decentralized cloud storage system with privacy-focused access control built using blockchain technologies.
+A decentralized cloud-storage solution with privacy-focused access control using blockchain technologies.
 
-**Technologies:** `Blockchain` • `IPFS` • `ECC` • `Cloud Storage`
+**Tech:** `Blockchain` `IPFS` `ECC` `Cloud Storage`
 
 ---
 
 ### 🏛️ Government Scheme Chatbot
 
-A web-based chatbot that helps people find and understand information about government schemes.
+A web-based chatbot designed to help users find and understand information about government schemes.
 
-**Technologies:** `Python` • `Flask` • `HTML` • `CSS` • `JavaScript`
+**Tech:** `Python` `Flask` `HTML` `CSS` `JavaScript`
 
 ---
 
 ### 🌐 Personal Portfolio
 
-My personal portfolio website where I showcase my skills, projects, and developer profile.
+My developer portfolio showcasing my skills, projects and technical journey.
 
-**Technologies:** `HTML` • `CSS` • `JavaScript`
+**Tech:** `HTML` `CSS` `JavaScript`
 
 <p>
   <a href="https://github.com/Sarancode6369/my-portfolio">
@@ -130,7 +131,7 @@ My personal portfolio website where I showcase my skills, projects, and develope
 
 ---
 
-## 📊 GitHub Statistics
+# 📊 GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Sarancode6369&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
@@ -139,7 +140,7 @@ My personal portfolio website where I showcase my skills, projects, and develope
 
 ---
 
-## 🔥 GitHub Streak
+# 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Sarancode6369&theme=tokyonight&hide_border=true" />
@@ -147,19 +148,7 @@ My personal portfolio website where I showcase my skills, projects, and develope
 
 ---
 
-## 🌱 Currently Learning
-
-* ☕ Advanced Java
-* 🌱 Spring Boot
-* 🔗 REST API Development
-* ⚛️ React.js
-* 🗄️ SQL & Database Management
-* 🧩 Data Structures & Algorithms
-* 🏗️ Software Development Best Practices
-
----
-
-## 📈 Contribution Activity
+# 📈 Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sarancode6369&theme=tokyo-night&hide_border=true&area=true" />
@@ -167,7 +156,21 @@ My personal portfolio website where I showcase my skills, projects, and develope
 
 ---
 
-## 🎯 2026 Goals
+# 🌱 Currently Learning
+
+```text
+☕ Advanced Java
+🌱 Spring Boot
+🔗 REST API Development
+⚛️ React.js
+🗄️ SQL & Database Management
+🧩 Data Structures & Algorithms
+🏗️ Software Development Best Practices
+```
+
+---
+
+# 🎯 2026 Goals
 
 * 🚀 Build production-ready applications
 * ☕ Strengthen Java & Spring Boot
@@ -179,24 +182,27 @@ My personal portfolio website where I showcase my skills, projects, and develope
 
 ---
 
-## 👀 Profile Visitors
+# 🤝 Let's Connect
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sarancode6369&label=PROFILE%20VIEWS&style=for-the-badge" />
+  <a href="https://www.linkedin.com/in/saran-v-65bb31300/">
+    <img src="https://img.shields.io/badge/LinkedIn-Saran%20V-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/Sarancode6369">
+    <img src="https://img.shields.io/badge/GitHub-Sarancode6369-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/Sarancode6369/my-portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-00C7B7?style=for-the-badge&logo=googlechrome" />
+  </a>
 </p>
 
 ---
 
-## 💡 Developer Quote
-
-> "First, solve the problem. Then, write the code."
-
----
-
-<h3 align="center">
-  ⭐ Thanks for stopping by!
-</h3>
+<p align="center">
+  <b>💻 Code • 🚀 Build • 📚 Learn • 🔥 Repeat</b>
+</p>
 
 <p align="center">
-  💻 Keep Coding • 🚀 Keep Building • 📚 Keep Learning
+  ⭐ Thanks for visiting my GitHub profile!
 </p>
+

@@ -1,5 +1,5 @@
 <!--
-  SARAN AI · Robot-themed GitHub profile README
+  SARAN V · Robot-themed GitHub profile README
   Palette: #0A0A0F black · #0F172A navy · #3B82F6 blue · #7C3AED purple · #00E5FF cyan
   Robot assets live in /assets (animated SVG, self-hosted, no scripts).
   Items marked TODO need your input (see SETUP.md).

@@ -10,7 +10,7 @@
 <div align="center">
 
 <a href="https://github.com/Sarancode6369">
-  <img src="assets/saran-ai-hero.svg" alt="SARAN AI, a 3D robot mascot saying: Hello! Welcome to Saran's Developer World." width="100%" />
+  <img src="assets/saran-ai-hero(1).svg" alt="SARAN AI, a 3D robot mascot saying: Hello! Welcome to Saran's Developer World." width="100%" />
 </a>
 
 <br/>

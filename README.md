@@ -226,21 +226,7 @@ I'm interested in **full stack development, backend systems, AI-integrated appli
 
 <sub>ℹ️ Stats are generated live from your real GitHub data by public services. If a card shows an error, see the troubleshooting section in `SETUP.md`.</sub>
 
-<!-- ═══════════════ 7. CONTRIBUTION SNAKE ═══════════════ -->
 
-### 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarancode6369/Sarancode6369/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sarancode6369/Sarancode6369/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Sarancode6369/Sarancode6369/output/github-snake-dark.svg" width="100%" />
-  </picture>
-</div>
-
-<sub>ℹ️ The snake appears after the GitHub Action in `.github/workflows/snake.yml` has run once.</sub>
-
-<img src="assets/saran-ai-divider.svg" alt="" width="100%" />
 
 <!-- ═══════════════ 8 + 9. CODING PROFILES & CONTACT ═══════════════ -->
 

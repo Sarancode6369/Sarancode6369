@@ -31,7 +31,7 @@
 ## 👋 About Me
 
 <div align="center">
-  <img src="Assets/header.gif" alt="Pixel art of a developer wearing headphones, coding at a glowing monitor in a warmly lit office" width="80%", height="10%" />
+  <img src="Assets/header.gif" alt="Pixel art of a developer wearing headphones, coding at a glowing monitor in a warmly lit office" width="100%", height="20%" />
 </div>
 
 I'm **Saran V**, a Junior Full Stack Developer and B.Tech Information Technology graduate interested in building modern web applications, backend systems and AI-integrated solutions.

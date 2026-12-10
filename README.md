@@ -30,6 +30,10 @@
 
 ## 👋 About Me
 
+<div align="center">
+  <img src="Assets/dev-desk.png" alt="Pixel art of a developer wearing headphones, coding at a glowing monitor in a warmly lit office" width="40%" />
+</div>
+
 I'm **Saran V**, a Junior Full Stack Developer and B.Tech Information Technology graduate interested in building modern web applications, backend systems and AI-integrated solutions.
 
 I enjoy solving programming problems, learning new technologies and developing practical projects.
@@ -63,61 +67,41 @@ Igenuine Soft Solution
 
 ## 🔭 Currently Working On
 
-- Developing full-stack web applications
-- Improving Java, JavaScript and Python programming skills
-- Exploring React.js and modern frontend development
-- Learning backend development and REST APIs
-- Exploring AI integrations and LLM-powered applications
-- Improving Data Structures and Algorithms
-- Learning cloud technologies and deployment
+- Java and Spring Boot development
+- React.js and JavaScript applications
+- Python and Flask applications
+- REST API development
+- Database management using MySQL
+- AI-powered application integration
+
+## 📖 Currently Learning
+
+- Advanced Java and Spring Boot
+- React.js development
+- Backend architecture and API development
+- Cloud fundamentals with AWS
+- AI and LLM application integration
+- Data Structures and Algorithms
 
 ---
 
 ## 🛠️ Tech Stack
 
-> **Hands-on** = used in my projects or internship. **Learning** = actively studying; I'm not claiming professional experience here.
-
-### ✅ Hands-On Experience
+> Skills listed from my latest resume. Areas I am still building depth in are under **Currently Learning** above.
 
 <div align="center">
 
 | Category | Technologies |
 | :-- | :-- |
-| **Backend** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **AI** | ![Groq](https://img.shields.io/badge/Groq%20API-F55036?style=flat-square&logoColor=white) LLM API integration |
-| **Deployment** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) |
-| **CS Fundamentals** | OOP · Java Collections · Exception Handling · Problem Solving · Data Structures & Algorithms |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" height="40" alt="Frontend technology icons" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring,nodejs,python,flask&theme=dark" height="40" alt="Backend technology icons" /> ![REST APIs](https://img.shields.io/badge/REST%20APIs-7C3AED?style=flat-square) |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="40" alt="Databases technology icons" /> ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) |
+| **AI & Integration** | ![LLM APIs](https://img.shields.io/badge/LLM%20APIs-302B63?style=flat-square) ![Groq API](https://img.shields.io/badge/Groq%20API-F55036?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat-square) |
+| **Blockchain** | ![Blockchain](https://img.shields.io/badge/Blockchain-121D33?style=flat-square&logo=ethereum&logoColor=white) ![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white) ![ECC Encryption](https://img.shields.io/badge/ECC%20Encryption-7C3AED?style=flat-square) |
+| **Cloud** | <img src="https://skillicons.dev/icons?i=aws,vercel&theme=dark" height="40" alt="Cloud technology icons" /> |
+| **Core CS** | ![OOP](https://img.shields.io/badge/OOP-ED8B00?style=flat-square) ![Data Structures & Algorithms](https://img.shields.io/badge/Data%20Structures%20&%20Algorithms-0891B2?style=flat-square) ![Java Collections](https://img.shields.io/badge/Java%20Collections-ED8B00?style=flat-square) ![Exception Handling](https://img.shields.io/badge/Exception%20Handling-302B63?style=flat-square) ![Problem Solving](https://img.shields.io/badge/Problem%20Solving-00D4FF?style=flat-square) |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github&theme=dark" height="40" alt="Tools technology icons" /> |
 
-</div>
-
-### 📚 Learning & Exploring
-
-<div align="center">
-
-| Category | Technologies |
-| :-- | :-- |
-| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) REST APIs |
-| **Frontend** | ![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-| **AI & ML** | Prompt Engineering · Vector Databases · LLM-powered applications |
-| **CS** | System Design |
-
-</div>
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,js,nodejs,python,flask,html,css,mysql,git,github,vscode,maven,vercel&theme=dark" alt="Hands-on technology icons: Java, JavaScript, Node.js, Python, Flask, HTML, CSS, MySQL, Git, GitHub, VS Code, Maven, Vercel" />
-  </a>
-  <br/>
-  <sub>Currently learning</sub>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,spring,django,fastapi,postgres,mongodb,redis,aws,docker&theme=dark" alt="Learning technology icons: React, Spring, Django, FastAPI, PostgreSQL, MongoDB, Redis, AWS, Docker" />
-  </a>
 </div>
 
 ---
@@ -212,14 +196,12 @@ A decentralized cloud storage system using IPFS and blockchain with ECC-based en
 <div align="center">
 
 ![Java & OOP](https://img.shields.io/badge/Java%20%26%20OOP-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React.js](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Backend Development](https://img.shields.io/badge/Backend%20Development-302B63?style=for-the-badge)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-7C3AED?style=for-the-badge)
-![SQL & MySQL](https://img.shields.io/badge/SQL%20%26%20MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Full Stack Development](https://img.shields.io/badge/Full%20Stack%20Development-0891B2?style=for-the-badge)
-![AI Integration](https://img.shields.io/badge/AI%20Integration-00D4FF?style=for-the-badge&logoColor=black)
+![JavaScript & React.js](https://img.shields.io/badge/JavaScript%20%26%20React.js-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python & Flask](https://img.shields.io/badge/Python%20%26%20Flask-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js & REST APIs](https://img.shields.io/badge/Node.js%20%26%20REST%20APIs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL & SQL](https://img.shields.io/badge/MySQL%20%26%20SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-F05032?style=for-the-badge&logo=git&logoColor=white)
+![AI API Integration](https://img.shields.io/badge/AI%20API%20Integration-00D4FF?style=for-the-badge)
 
 </div>
 

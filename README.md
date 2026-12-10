@@ -229,7 +229,7 @@ A decentralized cloud storage system using IPFS and blockchain with ECC-based en
 
 | | | |
 | :-- | :-- | :-- |
-| ⚛️ Advanced React.js | 🐍 Python, Django & FastAPI | ☁️ AWS & Docker |
+| ⚛️ Advanced React.js | 🐍 Python, FastAPI | ☁️ AWS & Docker |
 | 🐘 PostgreSQL & MongoDB | ⚡ Redis | 🧠 Large Language Models |
 | ✍️ Prompt Engineering | 🗄️ Vector Databases | 🏗️ System Design |
 
@@ -250,13 +250,9 @@ A decentralized cloud storage system using IPFS and blockchain with ECC-based en
 
 <div align="center">
 
-### 🤝 Let's Connect
 
-<a href="https://github.com/Sarancode6369"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/saran-v-65bb31300"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://saran-portfolio1-d88i.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:saran6369v@gmail.com"><img src="https://img.shields.io/badge/Email-00D4FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:0f0c29&height=120&section=footer" alt="" width="100%" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m3ayush/m3ayush/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m3ayush/m3ayush/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/m3ayush/m3ayush/output/github-snake.svg" />
+</picture>

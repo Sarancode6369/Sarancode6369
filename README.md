@@ -104,6 +104,22 @@ Igenuine Soft Solution
 
 </div>
 
+### 📚 Learning & Exploring
+
+> Technologies I'm studying and building toward. Listed as learning goals, not professional experience.
+
+<div align="center">
+
+| Category | Technologies |
+| :-- | :-- |
+| **Backend** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/django/django-plain.svg" width="40" height="40" alt="django" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="fastapi" /> &nbsp; Django · FastAPI · System Design |
+| **Cloud & DevOps** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="40" height="40" alt="amazonwebservices" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="40" height="40" alt="docker" /> &nbsp; AWS · Docker |
+| **Databases** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="postgresql" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="mongodb" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" width="40" height="40" alt="redis" /> &nbsp; PostgreSQL · MongoDB · Redis |
+| **AI / ML** | ![LLMs](https://img.shields.io/badge/LLMs-302B63?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat-square) ![Vector Databases](https://img.shields.io/badge/Vector%20Databases-0891B2?style=flat-square) |
+| **Frontend** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" height="40" alt="react" /> &nbsp; Advanced React.js |
+
+</div>
+
 ---
 
 ## 🚀 Featured Projects

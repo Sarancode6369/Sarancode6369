@@ -113,7 +113,7 @@ Igenuine Soft Solution
 | Category | Technologies |
 | :-- | :-- |
 | **Backend** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/django/django-plain.svg" width="40" height="40" alt="django" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="fastapi" /> &nbsp; Django · FastAPI · System Design |
-| **Cloud & DevOps** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="40" height="40" alt="amazonwebservices" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="40" height="40" alt="docker" /> &nbsp; AWS · Docker |
+| |
 | **Databases** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="postgresql" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="mongodb" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" width="40" height="40" alt="redis" /> &nbsp; PostgreSQL · MongoDB · Redis |
 | **AI / ML** | ![LLMs](https://img.shields.io/badge/LLMs-302B63?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat-square) ![Vector Databases](https://img.shields.io/badge/Vector%20Databases-0891B2?style=flat-square) |
 | **Frontend** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" height="40" alt="react" /> &nbsp; Advanced React.js |
@@ -207,21 +207,6 @@ A decentralized cloud storage system using IPFS and blockchain with ECC-based en
 
 ---
 
-## 💬 Ask Me About
-
-<div align="center">
-
-![Java & OOP](https://img.shields.io/badge/Java%20%26%20OOP-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript & React.js](https://img.shields.io/badge/JavaScript%20%26%20React.js-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python & Flask](https://img.shields.io/badge/Python%20%26%20Flask-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js & REST APIs](https://img.shields.io/badge/Node.js%20%26%20REST%20APIs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL & SQL](https://img.shields.io/badge/MySQL%20%26%20SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AI API Integration](https://img.shields.io/badge/AI%20API%20Integration-00D4FF?style=for-the-badge)
-
-</div>
-
----
 
 ## 🌱 Learning Goals
 

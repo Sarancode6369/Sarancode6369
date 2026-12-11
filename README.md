@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="Assets/output.gif" alt="Animated developer hero animation for Saran V" width="80%" />
+<img src="Assets/output2.gif" alt="Animated developer hero animation for Saran V" width="80%" />
 
 <br/><br/>
 

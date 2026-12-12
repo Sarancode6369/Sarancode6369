@@ -179,6 +179,7 @@ A decentralized cloud storage system using IPFS and blockchain with ECC-based en
 <a href="https://github.com/Sarancode6369">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sarancode6369&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=a855f7&text_color=c9d1d9" alt="Saran V's GitHub statistics" />
 </a>
+<br/>
 <a href="https://github.com/Sarancode6369">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarancode6369&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" alt="Saran V's most used programming languages" />
 </a>
@@ -190,16 +191,6 @@ A decentralized cloud storage system using IPFS and blockchain with ECC-based en
 </a>
 
 <br/>
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=Sarancode6369&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="Saran V's GitHub trophies" />
-</a>
-
-<br/>
-
-<a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sarancode6369&bg_color=0d1117&color=00d4ff&line=a855f7&point=ffffff&area=true&area_color=302b63&hide_border=true" alt="Saran V's GitHub contribution activity graph" width="100%" />
-</a>
 
 </div>
 

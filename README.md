@@ -205,7 +205,7 @@ A decentralized cloud storage system using IPFS and blockchain with ECC-based en
 
 | | | |
 | :-- | :-- | :-- |
-| ⚛️ Advanced React.js | 🐍 Python, FastAPI | ☁️ AWS & Docker |
+| ⚛️ Advanced React.js | 🐍 Python, FastAPI | ☁️ AWS  |
 | 🐘 PostgreSQL & MongoDB | ⚡ Redis | 🧠 Large Language Models |
 | ✍️ Prompt Engineering | 🗄️ Vector Databases | 🏗️ System Design |
 

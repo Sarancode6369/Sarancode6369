@@ -218,7 +218,7 @@ A decentralized cloud storage system using IPFS and blockchain with ECC-based en
 | **Education** | B.Tech Information Technology |
 | **Graduation** | 2026 &nbsp;·&nbsp; CGPA 7.90 |
 | **Internship** | Java Development Intern – Igenuine Soft Solution |
-| **Location** | Tamil Nadu, India |
+| **Location** | Trichy, Tamil Nadu, India |
 | **Interests** | Coding, Web Development, UI/UX Design, Logical Reasoning |
 | **Languages** | English, Tamil, Telugu |
 

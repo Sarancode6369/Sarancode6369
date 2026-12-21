@@ -20,8 +20,8 @@
 
 <br/><br/>
 
-<sub>Java &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; Python &nbsp;·&nbsp; AI Integration</sub>
 
+<sub>Java &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; Python &nbsp;·&nbsp; AI Integration</sub>
 </div>
 
 <br/>
